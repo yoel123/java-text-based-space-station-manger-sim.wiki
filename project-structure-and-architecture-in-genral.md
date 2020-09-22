@@ -12,9 +12,9 @@ for logic or non-view related operations there's the game manager with its stati
 might not sound flexible but it is (I know, I wrote the thing).
 
 there are also helper classes to help with things like reading files or casting datatypes.
-IndexableMap is a custom and very flexible collection that can act like a hashmap but also has features of other collections. mainly used to hold date.
+IndexableMap is a custom and very flexible collection that can act like a hashmap but also has features of other collections. mainly used to hold data.
 
-the database is basically IndexableMaps holding data, the data itself is a string separated by a comma when it's processed split is used to
+the database is basically IndexableMaps holding data, the data itself is a string separated by a comma when it's processed, split is used to
 turn it to an array. I might change this in the future.
 
 the window that holds the console is a big swing based console window class I found online(free to use and distribute).
