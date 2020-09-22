@@ -20,10 +20,17 @@ turn it to an array. I might change this in the future.
 the window that holds the console is a big swing based console window class I found online(free to use and distribute).
 
 ### file structure:
+
 folders/packges
+
 *db: holds all database related objects/class
+
 *game_objects: holds all game logic related class, like the game manager, player, event manager, market etc.
+
 also holds "modal" class like item so we can manipulate data easily.
+
 *helpers: holds all the helper class that are not related to view or game logic, it contains useful class that help development.
+
 *main: holds ymain.java, that holds the main method of the project.
+
 *screens: holds all the "game screens" (like start screen and main game screen) which are basically class extending the console menu class.
