@@ -2,7 +2,8 @@
 what you will need:
 
 *java installed
-*eclipse ide 
+
+*eclipse ide (the project was made on eclipse that's where you need to import it. to your local eclipse ide)
 
 *knowing java and programming also help.
 
