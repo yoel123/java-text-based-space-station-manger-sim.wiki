@@ -1,0 +1,19 @@
+
+what you will need:
+
+*java installed
+*eclipse ide 
+
+*knowing java and programming also help.
+
+from here you shod go and take a look at the project structure and architecture page.
+
+after that learn how to use the swing console.
+
+and then the menu manager and menus system. for the games "gui" and "view" part.
+
+after that read about the helper class used in this project.
+
+and once you're done with that have a look at the pages describing the game flow and logic ( game manager, player classes, etc).
+
+once you masterd all of this you can start devloping new features for the game.
