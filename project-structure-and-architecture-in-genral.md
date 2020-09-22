@@ -1,5 +1,5 @@
 
-I will try to explain how I designed all the project prices to work together.
+I will try to explain how I designed all the project pieces to work together.
 
 from a top view in general, I wanted a console menu system to handle all the input and output.
 the menu manager holds all the menus, runs the current menu and responsible for changing the current menu.
