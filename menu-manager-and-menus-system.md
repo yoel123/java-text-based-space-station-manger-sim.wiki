@@ -10,8 +10,8 @@ that's the menus loop.
 to do something with the input stored on next we need to overite the **menu_user_input** method (see an example for that in almost any child class of gconsole_menu in screens).
 
 
-**gmenu_manger** is the menu manager class. it holds all the menus on an arraylist, only one menu runs at a time.
-the menu manager also has a method to switch menus by their name (its easier to do this with a name rather than a position number in the arraylist).
+**gmenu_manger** is the menu manager class. it holds all the menus on an HashMap, only one menu runs at a time.
+the menu manager also has a method to switch menus by their name (its easier to do this with a name rather than a position number in an array).
 
 when you add a menu to the menu manager you also set its name like this:
 
