@@ -10,19 +10,25 @@ first, make sure you included C.java in your project and imported it to the page
 
 in main put this code:
 
+
 ` 
   C.io.setTitle("im the page title");
   C.io.println("Hello World!");
 `
+
 the first line will set the console window title, the second line will print hello world to the console.
 
 now we will demonstrate how to get user input:
 add these lines to your code
+
+
 `
        C.io.print("what is your name?");
        String name = C.io.nextLine();
        C.io.print("your name is "+name);
 `
+
+
 this code will ask you to input your name and then output "your name is (your input)"
 
 and that's it, with this alone you can create a text-based game, all you need is the ability to output text and get user input.
