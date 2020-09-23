@@ -13,6 +13,7 @@ in main put this code:
 
 ` 
   C.io.setTitle("im the page title");
+
   C.io.println("Hello World!");
 `
 
@@ -24,7 +25,9 @@ add these lines to your code
 
 `
        C.io.print("what is your name?");
+
        String name = C.io.nextLine();
+
        C.io.print("your name is "+name);
 `
 
