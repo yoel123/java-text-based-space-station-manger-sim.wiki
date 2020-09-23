@@ -32,13 +32,13 @@ from within a menu class instance like this:
 
 gm.change_menu("game_main");
 
-to start the program in main we simply call the game menu run method:
+to start the program in main we simply call the menu manger run method:
 
 gm.run();
 
 in a single menu class (a child class of gconsole_menu ), the menu items are stored on a string array attribute called **menu_items**
 
-its usually initialised on the constructor of the menu class like this:
+its usually initialized on the constructor of the menu class like this:
 
 '
 
