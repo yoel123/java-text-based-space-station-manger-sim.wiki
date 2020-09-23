@@ -2,7 +2,7 @@
 I will try to explain how I designed all the project pieces to work together.
 
 from a top view in general, I wanted a console menu system to handle all the input and output.
-the menu manager holds all the menus, runs the current menu and responsible for changing the current menu.
+the menu manager(gmenu_manger) holds all the menus(gconsole_menu classes), runs the current menu and responsible for changing the current menu.
 
 a single menu does two things, show menu items, and handle user input (get user input and respond to it).
 a menu shod be only the view without any logic done, but you can add methods that use other class methods todo "things".
