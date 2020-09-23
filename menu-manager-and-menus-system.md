@@ -1,0 +1,52 @@
+the games view side is the menu manager and menus system.
+the big concept is that most console programs are just text menus that wait for input,  not one menu, menus.
+
+so for a single menu, we have a class called  **gconsole_menu**, what it does is display a numbered menu and wait for user input.
+once it gets that input it saves it on an attribute called "next" (which holds the next input that the user just sent).
+
+by default the **gconsole_menu **class **menu_user_input **method does nothing so **gconsole_menu **will display the menu again and wait for input,
+that's the menus loop.
+
+to do something with the input stored on next we need to overite the **menu_user_input **method (see an example for that in almost any child class of gconsole_menu in screens).
+
+
+**gmenu_manger** is the menu manager class. it holds all the menus on an arraylist, only one menu runs at a time.
+the menu manager also has a method to switch menus by their name (its easier to do this with a name rather than a position number in the arraylist).
+
+when you add a menu to the menu manager you also set its name like this:
+
+gm.add_menu("start", tst);//(this is a line of code from ymain.java in the main method.)
+
+the first argument is the menu name "start", the second is the instance of the menu (usually a child class of gconsole_menu).
+
+to set start as the current menu we use this line:
+
+gm.change_menu("start");
+
+this will make the start menu run first.
+
+inside each menu class there's also a handle to the game manager class on an attribute called "gm" that way we can change a menu
+from within a menu class instance like this:
+
+//go to main game screen
+gm.change_menu("game_main");
+
+to start the program in main we simply call the game menu run method:
+
+gm.run();
+
+in a single menu class (a child class of gconsole_menu ), the menu items are stored on a string array attribute called **menu_items**
+
+its usually initialised on the constructor of the menu class like this:
+
+'
+
+		menu_items = new String[]{
+				"buy","sell","back"
+				};
+
+'
+
+that's basically how this system work.
+
+
