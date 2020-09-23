@@ -12,9 +12,11 @@ in main put this code:
 
 
 ` 
+
   C.io.setTitle("im the page title");
 
   C.io.println("Hello World!");
+
 `
 
 the first line will set the console window title, the second line will print hello world to the console.
@@ -24,11 +26,13 @@ add these lines to your code
 
 
 `
+
        C.io.print("what is your name?");
 
        String name = C.io.nextLine();
 
        C.io.print("your name is "+name);
+
 `
 
 
