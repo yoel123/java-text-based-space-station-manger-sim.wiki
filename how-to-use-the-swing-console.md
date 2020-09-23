@@ -6,7 +6,7 @@ in this page, you will learn how to use it on its own and how to use it with the
 
 create a new java project.
 
-first, make sure you included C.java in your project and imported it to the page you're going to use it in (the file with the main method).
+first, make sure you included C.java(get it from this repo) in your project and imported it to the page you're going to use it in (the file with the main method).
 
 in main put this code:
 
