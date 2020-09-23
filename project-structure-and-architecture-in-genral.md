@@ -21,9 +21,11 @@ the window that holds the console is a big swing based console window class I fo
 
 the big idea is separation of concerns and make stuff easy to handle, easy to edit, easy to add stuff, and easy to fix.
 for example: you want to add an item list and thers an error/bug, its (the problem) location is either in screens on 
-the screen you were working with or the game object that generates the list (but in reality, it can be worse maybe its a problem with how we use the database etc weirder things have happened).
-another example: you want to change how the prices change (aka "supply and demand"), you will not find it on the market_screen, its in the market class under game_objects folder/package as its logic and not view.
-you want to change the taxes? that's inside the player class (its a mini-feature so I didn't give it its own class).
+the screen you were working with or the game object that generates the list (but in reality, it can be worse maybe its a problem with how we use the database etc from my experience anything can break).
+
+another example: you want to change how the prices change each turn (aka "supply and demand"), you will not find it on the market_screen, its in the market class under game_objects folder/package as its logic and not view.
+
+you want to change the taxes? that's inside the player class (its a mini-feature so I didn't give it its own class and it mainly works with the player class).
 
 ### file structure:
 
