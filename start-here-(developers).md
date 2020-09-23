@@ -13,7 +13,7 @@ after that learn [how to use the swing console](https://github.com/yoel123/java-
 
 and then the [menu manager and menus system](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/menu-manager-and-menus-system). for the games "gui" and "view" part.
 
-after that read about the helper class used in this project.
+after that read about the helper classes used in this project.
 
 and once you're done with that have a look at the pages describing the game flow and logic ( game manager, player classes, etc).
 
