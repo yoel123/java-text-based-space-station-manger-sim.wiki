@@ -9,7 +9,7 @@ what you will need:
 
 from here you shod go and take a look at the [project structure and architecture page](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/project-structure-and-architecture-in-genral).
 
-after that learn how to use the swing console.
+after that learn [how to use the swing console](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/how-to-use-the-swing-console).
 
 and then the menu manager and menus system. for the games "gui" and "view" part.
 
