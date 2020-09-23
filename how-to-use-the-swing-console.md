@@ -40,7 +40,7 @@ this code will ask you to input your name and then output "your name is (your in
 
 and that's it, with this alone you can create a text-based game, all you need is the ability to output text and get user input.
 
-### how to use the GUI console with a menu class in game
+### how to use the GUI console with a menu (gconsole_menu) class in game
 
 its practically the same, but the handle for **C.io** is on an attribute called **cio**
 
