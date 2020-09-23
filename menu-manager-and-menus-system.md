@@ -1,10 +1,10 @@
 the games view side is the menu manager and menus system.
 the big concept is that most console programs are just text menus that wait for input,  not one menu, menus.
 
-so for a single menu, we have a class called  **gconsole_menu**, what it does is display a numbered menu and wait for user input.
+so for a single menu, we have a class called  **gconsole_menu** , what it does is display a numbered menu and wait for user input.
 once it gets that input it saves it on an attribute called "next" (which holds the next input that the user just sent).
 
-by default the **gconsole_menu **class **menu_user_input **method does nothing so **gconsole_menu **will display the menu again and wait for input,
+by default the **gconsole_menu ** class **menu_user_input ** method does nothing so **gconsole_menu ** will display the menu again and wait for input,
 that's the menus loop.
 
 to do something with the input stored on next we need to overite the **menu_user_input **method (see an example for that in almost any child class of gconsole_menu in screens).
