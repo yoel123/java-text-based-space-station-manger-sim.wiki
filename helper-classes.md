@@ -38,26 +38,27 @@ its a very effective collection.
 initialize and create(an IndexableMap with a string key and a string entrySet):
 
 `
-
 IndexableMap<String,String> db = new IndexableMap<String,String>();
-
 `
 
 
 add data and get data:
 
 `
-db.put("tst","test")
-db.get("tst");//will return the string test
+db.put("tst","test");
 
+db.get("tst");//will return the string test
 `
 
 loop data:
 
 `
 for (Entry<String, String> e : db.entrySet()) 
+
 {
+
     e.getValue();//returns the data of the current loop iteration
+
 }
 `
 
@@ -85,7 +86,6 @@ will probably used for save and load game.
 a helper class used for converting between datatyps:
 
 `
-
 //convert int to string
 
 yvars.yitostring(2);
@@ -102,7 +102,6 @@ yvars.ystodouble("0.5");
 //double to string
 
 yvars.ydtostring(1.2);
-
 `
 
 
