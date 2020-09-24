@@ -51,7 +51,7 @@ db.get("tst");//will return the string test
 `
 
 loop data:
-
+```
 for (Entry<String, String> e : db.entrySet()) 
 
 {
@@ -59,7 +59,7 @@ for (Entry<String, String> e : db.entrySet())
   e.getValue();//returns the data of the current loop iteration
 
 }
-
+```
 as a child of hashmap it has all of its methods too.
 
 
