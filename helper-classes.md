@@ -36,29 +36,32 @@ you can use it like a hashmap and get and set data by a string, but unlike a has
 its a very effective collection.
 
 initialize and create(an IndexableMap with a string key and a string entrySet):
-'
+
+`
 
 IndexableMap<String,String> db = new IndexableMap<String,String>();
 
-'
+`
+
 
 add data and get data:
 
-'
+`
 db.put("tst","test")
 db.get("tst");//will return the string test
 
-'
+`
 
 loop data:
-'
+
+`
 
 for (Entry<String, String> e : db.entrySet()) 
 {
     e.getValue();//returns the data of the current loop iteration
 }
 
-'
+`
 
 as a child of hashmap it has all of its methods too.
 
@@ -83,7 +86,7 @@ will probably used for save and load game.
 
 a helper class used for converting between datatyps:
 
-'
+`
 
 //convert int to string
 
@@ -102,7 +105,8 @@ yvars.ystodouble("0.5");
 
 yvars.ydtostring(1.2);
 
-'
+`
+
 
 take a look inside the class its very simple to use.
 
