@@ -64,6 +64,7 @@ as a child of hashmap it has all of its methods too.
 
 
 **S class:**
+
 a class used to output to console.
 
 S.o("bla");
@@ -73,6 +74,35 @@ is the equivlent of:
 System.out.println("bla");
 
 **ydb_s:**
+
 as of now, it is not used, what I use it for is to save data from serializable object to dat files and retrieve data from dat files.
 
 will probably used for save and load game.
+
+**yvars:**
+
+a helper class used for converting between datatyps:
+
+'
+
+//convert int to string
+
+yvars.yitostring(2);
+
+
+//convert string to int
+
+yvars.ystoint("5");
+
+//string to double
+
+yvars.ystodouble("0.5");
+
+//double to string
+
+yvars.ydtostring(1.2);
+
+'
+
+take a look inside the class its very simple to use.
+
