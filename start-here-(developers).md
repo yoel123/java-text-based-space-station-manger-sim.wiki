@@ -15,6 +15,6 @@ and then the [menu manager and menus system](https://github.com/yoel123/java-tex
 
 after that read about the [helper classes](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/helper-classes) used in this project.
 
-and once you're done with that have a look at the pages describing the game flow and logic ( game manager, player classes, etc).
+and once you're done with that have a look at the pages describing the [game flow and logic](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/game-flow-and-logic) ( game manager, player classes, etc).
 
 once you masterd all of this you can start devloping new features for the game.
