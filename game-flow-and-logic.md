@@ -3,7 +3,7 @@ all that is the menu system.
 
 the game logic goes through the game manager and the "game objects" class that are connected to the game manager
 
-###game manger
+## game manger
 
 starts the game, pass turns , saves the game.
 
