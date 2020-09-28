@@ -11,7 +11,11 @@ for logic or non-view related operations there's the game manager with its stati
 
 might not sound flexible but it is (I know, I wrote the thing).
 
+## program flow from the users prespective:
+
 ![java text based game](https://github.com/yoel123/java-text-based-space-station-manger-sim/blob/master/imgs/program%20flow.png?raw=true)
+
+**the user sees the menu and enters input if it's unknown show the menu again if it is a valid command do the command and go back to the menu system (either the previous menu or change menu depends on the user input/command).**
 
 there are also helper classes to help with things like reading files or casting datatypes.
 IndexableMap is a custom and very flexible collection that can act like a hashmap but also has features of other collections. mainly used to hold data.
