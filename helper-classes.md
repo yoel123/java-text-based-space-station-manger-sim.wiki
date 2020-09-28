@@ -9,18 +9,18 @@ it can get and return ints, Doubles, and strings.
 
 to use it you need to declare and initialize the class gyinput:
 
-gyinput ui = new gyinput(cio);
+`gyinput ui = new gyinput(cio);`
 
 the argument cio is a GUIConsoleIO object you get by calling c.io as that's the object that manages the consoles input and output,
 without it gyinput won't work.
 
 let's say you want to get the user name using ui (the gyinput instance we created) you wold write:
 
-String name = ui.get_string("please write your name");
+`String name = ui.get_string("please write your name");`
 
 and after that you wand his age:
 
-ing age = ui.get_int("what is your age?");
+`ing age = ui.get_int("what is your age?");`
 
 if the user will input anything but an int he will be asked to enter a number again (aka the validation).
 
@@ -37,18 +37,19 @@ its a very effective collection.
 
 initialize and create(an IndexableMap with a string key and a string entrySet):
 
-`
-IndexableMap<String,String> db = new IndexableMap<String,String>();
-`
+
+`IndexableMap<String,String> db = new IndexableMap<String,String>();`
+
 
 
 add data and get data:
 
-`
+```
 db.put("tst","test");
 
 db.get("tst");//will return the string test
-`
+
+```
 
 loop data:
 ```
@@ -67,11 +68,11 @@ as a child of hashmap it has all of its methods too.
 
 a class used to output to console.
 
-S.o("bla");
+`S.o("bla");`
 
 is the equivlent of:
 
-System.out.println("bla");
+`System.out.println("bla");`
 
 **ydb_s:**
 
@@ -83,7 +84,7 @@ will probably used for save and load game.
 
 a helper class used for converting between datatyps:
 
-`
+```
 //convert int to string
 
 yvars.yitostring(2);
@@ -100,7 +101,7 @@ yvars.ystodouble("0.5");
 //double to string
 
 yvars.ydtostring(1.2);
-`
+```
 
 
 take a look inside the class its very simple to use.
