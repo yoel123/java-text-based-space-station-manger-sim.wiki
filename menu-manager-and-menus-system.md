@@ -28,9 +28,9 @@ this will make the start menu run first.
 inside each menu class there's also a handle to the game manager class on an attribute called "gm" that way we can change a menu
 from within a menu class instance like this:
 
-   //go to main game screen
+`   //go to main game screen`
 
-   gm.change_menu("game_main");
+   `gm.change_menu("game_main");`
 
 to start the program in main we simply call the menu manager run method:
 
