@@ -15,30 +15,30 @@ the menu manager also has a method to switch menus by their name (its easier to 
 
 when you add a menu to the menu manager you also set its name like this:
 
-gm.add_menu("start", tst);//(this is a line of code from ymain.java in the main method.)
+`gm.add_menu("start", tst);//(this is a line of code from ymain.java in the main method.)`
 
 the first argument is the menu name "start", the second is the instance of the menu (usually a child class of gconsole_menu).
 
 to set start as the current menu we use this line:
 
-gm.change_menu("start");
+`gm.change_menu("start");`
 
 this will make the start menu run first.
 
 inside each menu class there's also a handle to the game manager class on an attribute called "gm" that way we can change a menu
 from within a menu class instance like this:
 
-//go to main game screen
+   //go to main game screen
 
-gm.change_menu("game_main");
+   gm.change_menu("game_main");
 
-to start the program in main we simply call the menu manger run method:
+to start the program in main we simply call the menu manager run method:
 
-gm.run();
+`gm.run();`
 
 in a single menu class (a child class of gconsole_menu ), the menu items are stored on a string array attribute called **menu_items**
 
-its usually initialized on the constructor of the menu class like this:
+it's usually initialized on the constructor of the menu class like this:
 
 '
 
