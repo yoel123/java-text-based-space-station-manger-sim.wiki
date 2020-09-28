@@ -11,6 +11,8 @@ for logic or non-view related operations there's the game manager with its stati
 
 might not sound flexible but it is (I know, I wrote the thing).
 
+![java text based game](https://github.com/yoel123/java-text-based-space-station-manger-sim/blob/master/imgs/program%20flow.png?raw=true)
+
 there are also helper classes to help with things like reading files or casting datatypes.
 IndexableMap is a custom and very flexible collection that can act like a hashmap but also has features of other collections. mainly used to hold data.
 
