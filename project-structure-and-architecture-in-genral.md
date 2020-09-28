@@ -31,14 +31,14 @@ you want to change the taxes? that's inside the player class (its a mini-feature
 
 folders/packges
 
-*db: holds all database related objects/class
+***db:** holds all database related objects/class
 
-*game_objects: holds all game logic related class, like the game manager, player, event manager, market etc.
+***game_objects:** holds all game logic related class, like the game manager, player, event manager, market etc.
 
 also holds "modal" class like item so we can manipulate data easily.
 
-*helpers: holds all the helper class that are not related to view or game logic, it contains useful class that help development.
+***helpers:** holds all the helper class that are not related to view or game logic, it contains useful class that help development.
 
-*main: holds ymain.java, that holds the main method of the project.
+***main:** holds ymain.java, that holds the main method of the project.
 
-*screens: holds all the "game screens" (like start screen and main game screen) which are basically class extending the console menu class.
+***screens**: holds all the "game screens" (like start screen and main game screen) which are basically class extending the console menu class.
