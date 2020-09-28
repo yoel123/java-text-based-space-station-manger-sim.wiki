@@ -3,9 +3,9 @@ what you will need:
 
 *java installed
 
-*eclipse ide (the project was made on eclipse that's where you need to import it. to your local eclipse ide)
+*eclipse ide (the project was made on eclipse that's where you need to import it. to your local eclipse ide, but can also be imported to IntelliJ ide)
 
-*knowing java and programming also help.
+*knowing java and programming also helps (i assume you know how to use the eclipse ide and know the java core).
 
 from here you shod go and take a look at the [project structure and architecture page](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/project-structure-and-architecture-in-genral).
 
