@@ -7,7 +7,7 @@ the menu manager(gmenu_manger) holds all the menus(gconsole_menu classes), runs 
 a single menu does two things, show menu items, and handle user input (get user input and respond to it).
 a menu shod be only the view without any logic done, but you can add methods that use other class methods todo "things".
 
-for logic or non-view related operations there's the game manager with its static attributes and methods that can be used all over the game program.
+for logic or non-view related operations, there's the game manager with its static attributes and methods that can be used all over the game program.
 
 might not sound flexible but it is (I know, I wrote the thing).
 
@@ -15,7 +15,13 @@ might not sound flexible but it is (I know, I wrote the thing).
 
 ![java text based game](https://github.com/yoel123/java-text-based-space-station-manger-sim/blob/master/imgs/program%20flow.png?raw=true)
 
-**the user sees the menu and enters input if it's unknown show the menu again if it is a valid command do the command and go back to the menu system (either the previous menu or change menu depends on the user input/command).**
+**the user sees the menu and enters input(the number of the menu item usually) if it's unknown show the menu again if it is a valid command do the command and go back to the menu system (either the previous menu or change menu depends on the user input/command).**
+
+## program flow logical view
+
+![java text based game flow](https://github.com/yoel123/java-text-based-space-station-manger-sim/blob/master/imgs/program%20flow2.png?raw=true)
+
+**the same as before showing the current menu, get input if its inside menu_user_input method of this menu and do something, usually game logic method called from the game manager object. or it can just be a call to change the current menu (it's part of the menu system) then the menu will be changed and a new menu will be displayed to the user.**
 
 there are also helper classes to help with things like reading files or casting datatypes.
 IndexableMap is a custom and very flexible collection that can act like a hashmap but also has features of other collections. mainly used to hold data.
