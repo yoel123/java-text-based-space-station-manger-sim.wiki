@@ -7,6 +7,8 @@ what you will need:
 
 *knowing java and programming also helps (i assume you know how to use the eclipse ide and know the java core).
 
+and don't forget to run the game at least once so you will see how everything works.
+
 from here you shod go and take a look at the [project structure and architecture page](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/project-structure-and-architecture-in-genral).
 
 after that learn [how to use the swing console](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/how-to-use-the-swing-console).
