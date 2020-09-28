@@ -21,7 +21,7 @@ might not sound flexible but it is (I know, I wrote the thing).
 
 ![java text based game flow](https://github.com/yoel123/java-text-based-space-station-manger-sim/blob/master/imgs/program%20flow2.png?raw=true)
 
-**the same as before showing the current menu, get input if its inside menu_user_input method of this menu and do something, usually game logic method called from the game manager object. or it can just be a call to change the current menu (it's part of the menu system) then the menu will be changed and a new menu will be displayed to the user.**
+**the same as before showing the current menu, get input, if its inside menu_user_input method of this menu, and do something, usually game logic method called from the game manager object. or it can just be a call to change the current menu (it's part of the menu system) then the menu will be changed and a new menu will be displayed to the user.**
 
 there are also helper classes to help with things like reading files or casting datatypes.
 IndexableMap is a custom and very flexible collection that can act like a hashmap but also has features of other collections. mainly used to hold data.
