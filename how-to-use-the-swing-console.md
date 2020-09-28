@@ -11,13 +11,12 @@ first, make sure you included C.java(get it from this repo) in your project and 
 in main put this code:
 
 
-` 
+''' 
 
   C.io.setTitle("im the page title");
 
   C.io.println("Hello World!");
-
-`
+'''
 
 the first line will set the console window title, the second line will print hello world to the console.
 
