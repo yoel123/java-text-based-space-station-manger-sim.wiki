@@ -48,6 +48,23 @@ it's usually initialized on the constructor of the menu class like this:
 
 '
 
+how to get user input:
+
+```
+@Override
+public void menu_user_input() 
+{
+     super.menu_user_input();
+     //user input was 1
+     if(next.equals("1")) 
+     {
+       //do somthing
+     }
+}//end menu_user_input
+```
+
+basically, you override menu_user_input method inside a gconsole_menu child class, the super menu_user_input  puts the user input on an attribute called next, and to respond to it just check if next equals to the input your expecting, let's say 1 is buy, then call the buy method from market (check do_buy() in the market screen to see how it's done).
+
 that's basically how this system work.
 
 
