@@ -23,3 +23,5 @@ once you masterd all of this you can start devloping new features for the game.
 
 for any questions use this contact form:
 [https://ytutor.wordpress.com/console-based-space-station-game/](https://ytutor.wordpress.com/console-based-space-station-game/)
+
+how to contribute to this project using github 
