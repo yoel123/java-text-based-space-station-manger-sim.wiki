@@ -24,4 +24,8 @@ once you masterd all of this you can start devloping new features for the game.
 for any questions use this contact form:
 [https://ytutor.wordpress.com/console-based-space-station-game/](https://ytutor.wordpress.com/console-based-space-station-game/)
 
-how to contribute to this project using github 
+[how to contribute to this project using github.](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/how-to-contribute-to-this-project-using-github) 
+
+dont know what todo? what to contribute/help with, go to [issues](https://github.com/yoel123/java-text-based-space-station-manger-sim/issues), there you will see a big todo list of features and other stuff i want to implement in the game.
+
+still lost? contact us.
