@@ -17,3 +17,5 @@ this guide assumes you know the basics of how to use git (clone, push new change
 so to recap, fork the projects repo, make your changes do a pull request, wait for pull request to be approved.
 
 or easier just contact me.
+
+![git in nutshell](https://imgs.xkcd.com/comics/git.png)
