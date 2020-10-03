@@ -52,6 +52,16 @@ you can also use `cio.println("bla");` to print a line.
 and you can also use the normal java console output (the GUI console listens to the system output too),
 so you can use my console output shortcut too: `S.o("bla");`
 
+also, note that the **screen is cleared before menu update** use the messge attribute to add a messge before the menu is printed:
+
+```
+messge ="bla";
+```
+
+or get an empty input to stop the program for a moment like "press enter to continue". 
+
+the best way to understand this is to look at a screen class and see how it works.
+
 to get input easier I suggest you use my gyinput helper class, it does this in an easier way and validates the input too.
 there is an example of how to do this on almost every menu class that gets user input.
 
