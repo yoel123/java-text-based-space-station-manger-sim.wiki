@@ -29,4 +29,8 @@ or easier just contact me.
 
 ![chuck approves pull](https://memegenerator.net/img/instances/64177420.jpg)
 
+**and:**
+
+![dont break build](https://i.pinimg.com/originals/64/be/2b/64be2b391deb900768d1355e9a5e1300.jpg)
+
 ![git in nutshell](https://imgs.xkcd.com/comics/git.png)
