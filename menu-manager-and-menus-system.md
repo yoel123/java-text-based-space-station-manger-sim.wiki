@@ -65,6 +65,14 @@ public void menu_user_input()
 
 basically, you override menu_user_input method inside a gconsole_menu child class, the super menu_user_input  puts the user input on an attribute called next, and to respond to it just check if next equals to the input your expecting, let's say 1 is buy, then call the buy method from market (check do_buy() in the market screen to see how it's done).
 
+if you want a message to be displayed after you get an unput you can put it on the message attribute:
+```
+messge = "bla";
+```
+otherwise, the screen gets cleard before the next menu update
+
+you can also wait for empty input (like press enter to continue).
+
 that's basically how this system work.
 
 
