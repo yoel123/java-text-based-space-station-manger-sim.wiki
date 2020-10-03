@@ -18,4 +18,15 @@ so to recap, fork the projects repo, make your changes do a pull request, wait f
 
 or easier just contact me.
 
+**and don't worry if your pull request gets rejected, get used to it you will see it a lot in your life, I'm used to it,**
+
+**its nothing personal, worst case contact me and ill explain everything.**
+
+
+![rejected pull](https://img.devrant.com/devrant/rant/r_1093684_asuWE.jpg)
+
+**but when your pull is approved:**
+
+![chuck approves pull](https://memegenerator.net/img/instances/64177420.jpg)
+
 ![git in nutshell](https://imgs.xkcd.com/comics/git.png)
