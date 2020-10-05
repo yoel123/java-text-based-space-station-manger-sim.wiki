@@ -29,7 +29,7 @@ player class has a few methods to manipulate its items. buy,sell,get_item(by nam
 
 let's say we want to make an event that requires the player to have 3 engines for some reason.
 
-to get the engine item handle we will write:
+to get the engine item handle (from player) we will write:
 
 ```
 item e = game_manger.p.get_item("engine");
