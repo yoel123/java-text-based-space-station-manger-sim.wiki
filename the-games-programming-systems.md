@@ -1,4 +1,4 @@
-the big idea is: make everything easy to use, accessible using one or two methods.
+the big idea is: make everything easy to use, accessible using one or two methods to manipulate the feature you want.
 
 let's say you want to add a structure (just a hypothetical example), you add it to the structure database, and if it has a special event add it at the method "stractures_spacial_events" at stracture_manger.java in-game objects package.
 
@@ -32,9 +32,29 @@ let's say we want to make an event that requires the player to have 3 engines fo
 to get the engine item handle we will write:
 
 ```
-item e = game_manger.p.get_item(engine);
+item e = game_manger.p.get_item("engine");
 
 ```
 this can be done from any object in the game.
 
+if the player never got an engine e will be null check it like that:
+
+```
+if(e==null){/*do somthing*/}
+
+```
+now lets check if he has 3 of these (if e is not null):
+
+```
+
+if(e.amount>3){/*do somthing*/}
+
+```
+
+need to remove 3 engines?
+```
+
+e.amount-=3;
+
+```
 
