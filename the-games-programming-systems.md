@@ -1,0 +1,40 @@
+the big idea is: make everything easy to use, accessible using one or two methods.
+
+let's say you want to add a structure (just a hypothetical example), you add it to the structure database, and if it has a special event add it at the method "stractures_spacial_events" at stracture_manger.java in-game objects package.
+
+now you can add 10 of these with their own stats and events, by just adding to the database and a method in some class. no need to reinvent the wheel or think about what to do where etc.
+
+lets start  
+
+## item system:
+
+add an item:
+
+go to db packge, then open item db, inside the method gen_items() after all the item add:
+
+db.put("item name","item name",5,0,2,1,30");
+
+the first string is the handle that will be used to call the item using db.get("item name").
+
+the second string is the data separated by a comma here is the data table columns:
+//name,amount,paid,cost,min_price,max_price
+
+so in "item name" the 5 is the amount then 0 is how much was paid for the item of this type,2 is the current cost , 1,30 is the price range from 1-30.
+
+all items will be added to the market items attribute, items data is stored on the item class that acts as a modal for the data (item.java is inside game_object package).
+
+the items owned by the player are stored on the player class on items ArrayList (its an arraylist in market too).
+
+player class has a few methods to manipulate its items. buy,sell,get_item(by name), and items_list(returns a string list of players items).
+
+let's say we want to make an event that requires the player to have 3 engines for some reason.
+
+to get the engine item handle we will write:
+
+```
+item e = game_manger.p.get_item(engine);
+
+```
+this can be done from any object in the game.
+
+
