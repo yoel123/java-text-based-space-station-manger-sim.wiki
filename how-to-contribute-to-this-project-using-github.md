@@ -33,4 +33,10 @@ or easier just contact me.
 
 ![dont break build](https://i.pinimg.com/originals/64/be/2b/64be2b391deb900768d1355e9a5e1300.jpg)
 
+**and another thing:**
+before you start working ake a pull from master to make sure you have the latest code.
+
+if there are conflicts (like two people edited the same 10 files and same lines, yay!), take a look at the code (use a compere tool there are plenty), most are solvable easily, maybe if there were updates to the master branch(or whatever branch) while you develop your stuff, try using merge to merge changes(backup everything just in case you mess up miserably), also test that everything works after merge.
+
 ![git in nutshell](https://imgs.xkcd.com/comics/git.png)
+
