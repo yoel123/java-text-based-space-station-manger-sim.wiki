@@ -2,7 +2,7 @@
 
 the big idea is: make everything easy to use, accessible using one or two methods to manipulate the feature you want.
 
-let's say you want to add a structure (just a hypothetical example), you add it to the structure database, and if it has a special event add it at the method "stractures_spacial_events" at stracture_manger.java in-game objects package.
+let's say you want to add a structure (just a hypothetical example), you add it to the structure database, and if it has a special event add it at the method "stractures_spacial_events" at stracture_manger.java in:game objects package.
 
 now you can add 10 of these with their own stats and events, by just adding to the database and a method in some class. no need to reinvent the wheel or think about what to do where etc.
 
@@ -126,13 +126,52 @@ inside `do_event` thers all of the activatble events logic like:
 if(action.equals("smuglers_sell")) 
 		{
 ```
-will run if its a smuglers_sell event (there can be a couple of events that have the same action.
+will run if its a smuglers_sell event (there can be a couple of events that have the same action in the database).
 
 each event logic is special as it meant to change the games pace a little.
+
+**immediate events** are run as soon as `random_events` methods pick one.
+
+the logic of immediate events is inside `do_immidiate `method like:
+```
+                //events that cause you to loss money
+		if(action.equals("money_reduce")) 
+		{
+```
+as you can see its the same as `do_event `the difference is that you don't ask for user input, immediate events resolve automatically.
+
+like activatable events, the action logic can be used with multiple events in the database, "money_reduce" action can be a "meteor shower" or "armed robbery"(this event type can be negated by buying insurance we don't want an event that breaks the game).
+
+and it can have any type of logic you can imagine.
+
+**long term events** are a bit different they work with counters,as they are events that happen after a few turns, the counter collection and the current counter list are attributes of player class:
+
+`counters_list` is an ArrayList and attribute of `player.java` it holds the names of all long term events currently waiting to happen.
+
+`counters` is a IndexableMap and attribute of `player.java` it holds the counter count and the max value it will count to (done behind the scenes using methods (inside the player class):
+
+`add_counter` is a method that adds a counter, it gets the name and the duration example: `add_counter("bla bla",3)` this means bla bla will happen in 3 turns.
+
+`add_counter_once` is the same as `add_counter` but it won't add the counter if its already exists in counter ,useful if you want one instance of a certain long-term event.
+
+`remove_counter` does exactly what it says, removes a counter by name lets say we want to remove "bla bla" we will call `remove_counter("bla bla")`.
+
+`reset_counter` resets a counter by name, in case you want the long term event to run from the start again.
+
+each `pass_turn ` the counters will be updated using `long_term_events_update` of the `event_manger `class. once a counter is finished `do_long_term_events` will run (also inside  `event_manger `).
+
+`do_long_term_events` is where the event happens, like immediate and activate events each event has its own unique logic :
+```
+if(name.equals("worker_union_fine")) 
+		{
+```
+for example inside this if is the logic that will happen once the timer for worker_union_fine ends, the player will get a fine for not paying his employees.
 
 ## tax system
 
 this one is a smaller system
+
+## station personal system
 
 
 
