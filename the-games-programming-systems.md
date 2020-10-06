@@ -66,13 +66,13 @@ obviously, it heavily uses and relies on the item system.
 
 what it does is handle buying selling and displaying items.
 
-its methods are mainly on market.java and player.java in game game_objects packge.
+its methods are mainly on `market.java` and` player.java` in game_objects package.
 
-in market, we have methods that deal with the market's supply and demand (`supply_and_demend_gen `method),`display_all `markets items method, and a method that just gets the items price by items position in the items arraylist `get_item_price`.
+in market, we have methods that deal with the market's supply and demand (`supply_and_demend_gen `method),`display_all `method displays all markets items , and a method that just gets the items price by items position in the items ArrayList `get_item_price`.
 
-`pupulate_items `fills the items array list inside market.
+`pupulate_items `fills the items array list inside market with all the items inside item db.
 
-player also has an ArrayList of items why? simple the player has items he owns and thers the items available for trade in market, both are different things.
+the player also has an ArrayList of items why? simple the player has items he owns and thers the items available for trade in market, both are different things.
 
 the markets `supply_and_demend_gen `changes the prices and amount of items in the market, for now it does this randomly for each item in the items ArrayList in the market.
 
@@ -80,6 +80,59 @@ the players item prices change to the market items using markets `update_player_
 
 `game_manger.m.update_player_item_price(game_manger.p);`
 
+player has `buy `and `sell `methods to manipulate his own items, `get_item` method will get an item modal by name from players items, `items_list `method will return a string with all the players items.
+
+`buy `method gets an item and the amount of the item you want to buy, it calculates the price and all the rest inside.
+
+`sell` method is the opposite of buy, it adds credits and reduces an item amount, it gets a price (price per item) after the amount because some events let you sell items at different prices than its attribute price\cost.
+it also calculates the tax you owe from the sell and adds it to tax owed, so if you want to sell on "black market" dont use sell.
+
+for both sell and buy return a boolean, if a buy or sell item succeeds it will return true.
+
+example use in smuglers_sell event in `do_event `in `event_manger.java`:
+```
+
+				//check if can buy
+				if(game_manger.p.buy(goods_to_sell, goods_amount)) 
+				{
+					cio.println("done deal");
+					messge = "done deal";
+				}else 
+				{
+					cio.println("deal failed (you dont have enough credits");
+					messge = "deal failed";
+				}
+
+```
+
+that's how players buy method is used, can be used like this all over the project. it could have been sell method, with minor changes.
+
+## event system
+
+there are 3 types, for now, events you activate in events screen, immediate events that happen as soon as they appear (you see their results on event screen the same turn they happen, and long term events to handle events that happen after a few turns.
+
+all possible none long term event that can happen are stored on the `event_db` from this pool events are generated.
+
+regular events and immediate events that happen or can be activated are stored on the players events ArrayList attributes.
+ 
+those events are added using `random_events `method of `event_manger` class.
+
+`random_events ` runs inside `game_manger` inside `pass_turn` method once the players selects the pass turn option in the games main menu.
+
+inside `game_main` screen `show_events` shows all the activatable events and immediate events that happened this turn. it asks the player to select an event, and then the event runs in `do_event` method of `event_manger`.
+
+inside `do_event` thers all of the activatble events logic like:
+```
+if(action.equals("smuglers_sell")) 
+		{
+```
+will run if its a smuglers_sell event (there can be a couple of events that have the same action.
+
+each event logic is special as it meant to change the games pace a little.
+
+## tax system
+
+this one is a smaller system
 
 
 
