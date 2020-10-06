@@ -167,6 +167,8 @@ if(name.equals("worker_union_fine"))
 ```
 for example inside this if is the logic that will happen once the timer for worker_union_fine ends, the player will get a fine for not paying his employees.
 
+and thats how the event system works, the code itself is not complicated to read once you know what it does.
+
 ## tax system
 
 this one is a smaller system
