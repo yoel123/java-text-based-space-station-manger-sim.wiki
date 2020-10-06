@@ -65,14 +65,38 @@ public void menu_user_input()
 
 basically, you override menu_user_input method inside a gconsole_menu child class, the super menu_user_input  puts the user input on an attribute called next, and to respond to it just check if next equals to the input your expecting, let's say 1 is buy, then call the buy method from market (check do_buy() in the market screen to see how it's done).
 
-if you want a message to be displayed after you get an unput you can put it on the message attribute:
+**if you want a message to be displayed after you get an input(after the menu updates and clears the screen) **you can put it on the message attribute:
 ```
 messge = "bla";
 ```
-otherwise, the screen gets cleard before the next menu update
+otherwise, the screen gets cleared before the next menu update
 
 you can also wait for empty input (like press enter to continue).
 
-that's basically how this system work.
+that's basically how this system works.
+
+## how not to output text using cio:
+
+so the user chose your menu item or inside your event (etc etc), you got his input and want to output a response you write:
+
+`cio.print("bla bla");`
+
+but it doesn't appear and all you see is the current menu items.
+
+**that's because the screen gets cleared every update!** and then it prints the current menu items.
+
+how to avoid it? ask for another string input "press enter to continue" if you have a gyinput instance on a variable called ui (for example):
+
+`ui.get_string("press enter to continue");`
+
+this will stop execution (and stop update from clearing the screen) until the user inputs anything.
+
+if your inside a menu object and want your text to appear above the menu use messge attribute:
+
+```
+messge = "bla bla";
+```
+it will be cleared the next update too (the menu waits for user input so it will happen after the user inputs something).
+
 
 
