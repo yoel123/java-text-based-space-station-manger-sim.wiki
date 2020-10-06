@@ -1,3 +1,5 @@
+![api do you speak it](https://memegenerator.net/img/instances/65615050.jpg)
+
 the big idea is: make everything easy to use, accessible using one or two methods to manipulate the feature you want.
 
 let's say you want to add a structure (just a hypothetical example), you add it to the structure database, and if it has a special event add it at the method "stractures_spacial_events" at stracture_manger.java in-game objects package.
@@ -57,4 +59,20 @@ need to remove 3 engines?
 e.amount-=3;
 
 ```
+
+## market system
+
+obviously, it heavily uses and relies on the item system.
+
+what it does is handle buying selling and displaying items.
+
+its methods are mainly on market.java and player.java in game game_objects packge.
+
+in market, we have methods that deal with the market's supply and demand, display all markets items, and a method that just gets the items price.
+
+pupulate_items fills the items array list inside market.
+
+player also has an ArrayList of items why? simple the player has items he owns and thers the items availble for trade in market, both are diffrent things.
+
+
 
