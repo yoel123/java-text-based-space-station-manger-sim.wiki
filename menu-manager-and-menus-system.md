@@ -75,7 +75,7 @@ you can also wait for empty input (like press enter to continue).
 
 that's basically how this system works.
 
-## how not to output text using cio:
+## how not to output text using cio (and how you shod):
 
 so the user chose your menu item or inside your event (etc etc), you got his input and want to output a response you write:
 
