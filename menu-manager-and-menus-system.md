@@ -85,13 +85,13 @@ but it doesn't appear and all you see is the current menu items.
 
 **that's because the screen gets cleared every update!** and then it prints the current menu items.
 
-how to avoid it? ask for another string input "press enter to continue" if you have a gyinput instance on a variable called ui (for example):
+how to avoid it? ask for another string input(after your output) "press enter to continue" if you have a gyinput instance on a variable called ui (for example):
 
 `ui.get_string("press enter to continue");`
 
 this will stop execution (and stop update from clearing the screen) until the user inputs anything.
 
-if your inside a menu object and want your text to appear above the menu use messge attribute:
+if you're inside a menu object and want your text to appear above the menu use messge attribute:
 
 ```
 messge = "bla bla";
