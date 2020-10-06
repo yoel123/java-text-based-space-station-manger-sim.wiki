@@ -115,7 +115,7 @@ all possible none long term event that can happen are stored on the `event_db` f
 
 regular events and immediate events that happen or can be activated are stored on the players events ArrayList attributes.
  
-those events are added using `random_events `method of `event_manger` class.
+those events are added using `random_events `method of `event_manger` class (random_events also clears all previous none long term events).
 
 `random_events ` runs inside `game_manger` inside `pass_turn` method once the players selects the pass turn option in the games main menu.
 
