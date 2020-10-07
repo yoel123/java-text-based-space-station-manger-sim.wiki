@@ -273,4 +273,6 @@ the code inside that if will increment the times you got a worker union fine:
 
 the fine is multiplied by the times you got it and once you get too many, your business gets closed.
 
+## upgrade system
+
 
