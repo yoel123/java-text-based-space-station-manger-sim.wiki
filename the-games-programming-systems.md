@@ -171,11 +171,106 @@ and thats how the event system works, the code itself is not complicated to read
 
 ## tax system
 
-this one is a smaller system
+this one is a smaller system, most of it is in `player.java`.
+
+in short, tax is added when you sell stuff, if you don't, a counter will start for a long-term event, hen it ends you will get a fine.
+
+i made this before i had the long term events counters.
+
+`add_taxes `method inside `player ` is how you add taxes from player earnings, it gets the earnings multiply it by the `tax_rate` which is a player attribute, and adds the result of that calculation to `taxes_owed`.
+
+`taxes_owed` is how much tax you owe.
+
+`update_taxes` is a `player `method that runs every `pass_turn`.
+
+`update_taxes` checks if you owe taxes if you do it incraments `didnt_pay_taxes_c` attribute which is the counter that counts how many turns you didnt pay all your taxes. paying taxes resets `didnt_pay_taxes_c `to 0.
+
+if you dont and the counter exceeds 13 `taxes_problem` boolean attribute turns true. then you're in real problems.
+
+but before that `if(didnt_pay_taxes_c>didnt_pay_taxes_max) ` you will get a fine (tax increase).
+
+pay taxes functionality is in `mangment_screen ` under `pay_taxes` there the player is asked if he wants to pay taxes, if he does, the amount he chose to pay goes into player class `pay_taxes` method.
+
+and that's it for taxes, its a simple system for now.
 
 ## station personal system
 
+the station personal are used in events and calculating stats and other modifiers.
+
+general workers and engineers are used to maintain the station and its system, there will be a minimum number you need to run the station.
+
+guards are used for all security-related stats and events.
+
+all these are managed using `station_personal` class inside game objects package.
+
+`station_personal` is also an attribute in `player` called `s_personal` it holds an instance of `station_personal`.
+
+to access `station_personal` simply write:
+
+`game_manger.p.s_personal`
+
+from anywhere within the project.
+
+all of players station personal are stored on `station_personal`class attribute called  `plist` which is an IndexableMap used to store `character` class.
 
 
+`character` is a very flexible class it has two IndexableMaps one for `stats `and one for `traits`, in `station_personal` a character is used to describe a group o people like workers/guards, etc. usually `character` will be used to describe a single character.
+
+using `station_personal` class to add personal type thars `create_personal` method it gets three arguments:String name,int amount,int salary.
+
+let's say we want to add a guards type with the amount of 2 and salary of 300 per turn:
+
+`create_personal("guards", 2,300);`
+
+no we will add 3 more guards:
+
+`add_personal("guards", 3);`
+
+thers also a method to remove personal (incase you fire them etc etc):
+
+`remove_personal("guards", 3);`
+
+this will remove 3 guards.
+
+`calculate_salery` will return all of the station's personal salary that needs to be paied for this turn.
+
+the actual salary you need to pay from the last turns is stored on `payments_owed` attribute.
+
+in `player` thers a method called `incrament_sallery_owed` it does what it says it does, it incraments the salery you owe all of your orkers this turn to 
+`payments_owed` in the `station_personal` instance in player.
+
+`incrament_sallery_owed` is called every `pass_turn`
+
+inside `pass_turn`we have an if:
+
+```
+	//if owe personal payments
+		if(game_manger.p.s_personal.payments_owed>0) 
+		{
+			game_manger.p.add_counter_once("worker_union_fine",12);
+		}
+```
+if you don't pay your workers a timer will start, if you dont pay your workers you will get a fine.
+
+in `pay_sallery` in `player` once some of the salery is payd the counter is removed:
+
+`remove_counter("worker_union_fine");`
+
+you need to pay at least 200 credits for the counter to stop.
+
+if the time fires the long term event, inside `event_manger `inside `do_long_term_events` thers an if for worker_union_fine:
+
+```
+
+if(name.equals("worker_union_fine")) 
+		{
+
+```
+
+the code inside that if will increment the times you got a worker union fine:
+
+`game_manger.p.s_personal.union_fine++;`
+
+the fine is multiplied by the times you got it and once you get too many, your business gets closed.
 
 
