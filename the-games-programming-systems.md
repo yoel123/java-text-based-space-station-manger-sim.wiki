@@ -68,9 +68,9 @@ what it does is handle buying selling and displaying items.
 
 its methods are mainly on `market.java` and` player.java` in game_objects package.
 
-in market, we have methods that deal with the market's supply and demand (`supply_and_demend_gen `method),`display_all `method displays all markets items , and a method that just gets the items price by items position in the items ArrayList `get_item_price`.
+in `market.java`, we have methods that deal with the market's supply and demand (`supply_and_demend_gen `method),`display_all `method returns a string with all of markets items , and a method that just gets the items price by items position in the items ArrayList `get_item_price`.
 
-`pupulate_items `fills the items array list inside market with all the items inside item db.
+`pupulate_items `fills the items ArrayList inside market with all the items inside item db.
 
 the player also has an ArrayList of items why? simple the player has items he owns and thers the items available for trade in market, both are different things.
 
