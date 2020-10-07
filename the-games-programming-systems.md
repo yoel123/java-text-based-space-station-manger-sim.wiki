@@ -133,7 +133,7 @@ each event logic is special as it meant to change the games pace a little.
 **immediate events** are run as soon as `random_events` methods pick one.
 
 the logic of immediate events is inside `do_immidiate `method like:
-```
+```java
                 //events that cause you to loss money
 		if(action.equals("money_reduce")) 
 		{
