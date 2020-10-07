@@ -33,7 +33,7 @@ let's say we want to make an event that requires the player to have 3 engines fo
 
 to get the engine item handle (from player) we will write:
 
-```
+```java
 item e = game_manger.p.get_item("engine");
 
 ```
@@ -41,20 +41,20 @@ this can be done from any object in the game.
 
 if the player never got an engine e will be null check it like that:
 
-```
+```java
 if(e==null){/*do somthing*/}
 
 ```
 now lets check if he has 3 of these (if e is not null):
 
-```
+```java
 
 if(e.amount>3){/*do somthing*/}
 
 ```
 
 need to remove 3 engines?
-```
+```java
 
 e.amount-=3;
 
@@ -90,7 +90,7 @@ it also calculates the tax you owe from the sell and adds it to tax owed, so if 
 for both sell and buy return a boolean, if a buy or sell item succeeds it will return true.
 
 example use in smuglers_sell event in `do_event `in `event_manger.java`:
-```
+```java
 
 				//check if can buy
 				if(game_manger.p.buy(goods_to_sell, goods_amount)) 
@@ -122,7 +122,7 @@ those events are added using `random_events `method of `event_manger` class (ran
 inside `game_main` screen `show_events` shows all the activatable events and immediate events that happened this turn. it asks the player to select an event, and then the event runs in `do_event` method of `event_manger`.
 
 inside `do_event` thers all of the activatble events logic like:
-```
+```java
 if(action.equals("smuglers_sell")) 
 		{
 ```
@@ -161,7 +161,7 @@ and it can have any type of logic you can imagine.
 each `pass_turn ` the counters will be updated using `long_term_events_update` of the `event_manger `class. once a counter is finished `do_long_term_events` will run (also inside  `event_manger `).
 
 `do_long_term_events` is where the event happens, like immediate and activate events each event has its own unique logic :
-```
+```java
 if(name.equals("worker_union_fine")) 
 		{
 ```
@@ -243,7 +243,7 @@ in `player` thers a method called `incrament_sallery_owed` it does what it says 
 
 inside `pass_turn`we have an if:
 
-```
+```java
 	//if owe personal payments
 		if(game_manger.p.s_personal.payments_owed>0) 
 		{
@@ -260,7 +260,7 @@ you need to pay at least 200 credits for the counter to stop.
 
 if the time fires the long term event, inside `event_manger `inside `do_long_term_events` thers an if for worker_union_fine:
 
-```
+```java
 
 if(name.equals("worker_union_fine")) 
 		{
