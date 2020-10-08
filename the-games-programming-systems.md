@@ -287,6 +287,8 @@ what will it do depends on you, you can call the players upgrades for anything.
 
 so you can check if a player has an upgrade every pass_turn and then do something, or check if the player has a certain upgrade inside an event, lets say its a robbery event, check if "the player has the advanced security" upgrade then don't do the negative part of the event. or an event that increases supply and demand or anything you can think about.
 
+that's it, you add an event and program what it does somewhere so it will do something.
+
 
 
 
