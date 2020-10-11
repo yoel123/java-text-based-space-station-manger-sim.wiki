@@ -289,6 +289,13 @@ so you can check if a player has an upgrade every pass_turn and then do somethin
 
 that's it, you add an event and program what it does somewhere so it will do something.
 
+edit upgrade logic now has its own file called `upgrades_system` it's inside `game_objects` package.
+
+upgrades also may have requirements so the new upgrades table columns are:
+
+`//upgrade name,price,desc,requirement`
+requirement is a string of other upgrade names separated by a comma.
+
 
 
 
