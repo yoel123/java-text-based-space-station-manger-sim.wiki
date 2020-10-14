@@ -296,7 +296,9 @@ upgrades also may have requirements so the new upgrades table columns are:
 `//upgrade name,price,desc,requirement`
 requirement is a string of other upgrade names separated by a comma.
 
+## marketing system
 
+## station damage system
 
 
 
