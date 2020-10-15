@@ -294,11 +294,35 @@ edit upgrade logic now has its own file called `upgrades_system` it's inside `ga
 upgrades also may have requirements so the new upgrades table columns are:
 
 `//upgrade name,price,desc,requirement`
+
 requirement is a string of other upgrade names separated by a comma.
+
+some upgrades need you to have other upgrades operational
 
 ## marketing system
 
+marketing is used to get more goods in the market or advertising rent space.
+
+for now you can market for goods on `marketing_system `in `market_goods`
+
+marketing for goods increases all the goods amounts next turn for one turn.
+
+the more you pay for goods marketing the more people see it the more goods will come to your station (you asked for it).
+
 ## station damage system
+
+critical systems can be damaged and also upgrades.
+
+damaged upgrades cant be used (except for ones that give you a permanent bonus).
+
+critical systems can do a lot of problems.
+
+each turn your engineers will fix damages at the cost of supplies (if you have supplies).
+
+the more engineers you have the faster the repairs will be, see `damage_system.update_damege_effects` that method runs every `pass_turn`.
+
+
+
 
 
 
