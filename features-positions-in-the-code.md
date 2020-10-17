@@ -1,4 +1,4 @@
-![milasandra the code is long full of terrors](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTM3DlIH6TpH1dGIYaZ_qK1nk9ohCV5mojFWQ&usqp=CAU)
+![thanos long code](https://www.meme-arsenal.com/memes/2e70d3117a45cdfa766ee654cadce0cd.jpg)
 
 incase you want to explore the code yourself, this is a map of sorts.
 
