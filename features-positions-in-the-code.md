@@ -20,4 +20,19 @@ mostly inside `market.java` in `game_objects`:
 -`update_player_item_price` is used inside `market_screen.java` in `screens` inside `do_sell`method.
 
 -`get_item` is used inside `update_player_item_price` and inside `market_screen.java` in `screens` inside `do_sell`method.
+
+there are also a few market methods inside player.java  in `game_objects` (for the player items manipulation):
+
+-`buy` (item)  is used inside `market_screen.java` in `screens` inside `do_buy`method.
+
+also used inside `do_event` in `event_manger` in `game_objects` in smuglers_sell event.
+
+-`sell` (item)
+
+-`get_item`
+
+-`items_list`
+
+-`can_buy`
+
 </details>
