@@ -13,10 +13,11 @@ mostly inside `market.java` in `game_objects`:
 
 -`pupulate_items` method used in `market.java`
 
--`supply_and_demend_gen` is bieng called inside `game_manger.java` in `game_objects` in `start_game` method and `pass_turn `method
+-`supply_and_demend_gen` is called inside `game_manger.java` in `game_objects` in `start_game` method and `pass_turn `method
 
 -`display_all`(market items) is used in `market_screen.java` in `screens` inside `do_buy `method.
 
 -`update_player_item_price` is used inside `market_screen.java` in `screens` inside `do_sell`method.
- 
+
+-`get_item` is used inside `update_player_item_price` and inside `market_screen.java` in `screens` inside `do_sell`method.
 </details>
