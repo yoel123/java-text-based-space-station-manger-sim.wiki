@@ -21,6 +21,8 @@ and once you're done with that have a look at the pages describing the [game flo
 
 there are also "systems" that are part of the projects api/framework, meant to make things easy to manipulate add and change, they were not easy to plan but they are very easy to use read about it here (item system, upgrade system, events system, etc):[the games programming systems](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/the-games-programming-systems).
 
+thers also  a map of the [ features position in the code](https://github.com/yoel123/java-text-based-space-station-manger-sim/wiki/features-positions-in-the-code) of sorts
+
 once you masterd all of this you can start devloping new features for the game.
 
 for any questions use this contact form:
