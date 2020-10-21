@@ -222,7 +222,7 @@ let's say we want to add a guards type with the amount of 2 and salary of 300 pe
 
 `create_personal("guards", 2,300);`
 
-no we will add 3 more guards:
+now we will add 3 more guards:
 
 `add_personal("guards", 3);`
 
