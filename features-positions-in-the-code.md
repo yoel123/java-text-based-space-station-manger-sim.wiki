@@ -42,5 +42,64 @@ and `do_maintenance`.
 <details>
   <summary>tax system</summary>
 
-most of the methods are in `player.java`
+most of the methods are in `player.java`:
+
+-`add_taxes` used inside `sell `method in `player.java`
+
+-`update_taxes` used in `game_manger.java` in `pass_turn method`
+
+-`pay_taxes` used in `mangment_screen.java` inside a method with the same name `pay_taxes`
+
+the player attribute for the tax system are : taxes_owed,didnt_pay_taxes_c,didnt_pay_taxes_max,tax_rate,taxes_problem
 </details>
+
+
+<details>
+  <summary>show_stats player.java method</summary>
+
+used for showing general stats in a few screens:
+
+-`game_main.java`: in `menu_show`
+
+-`station_info_screen.java`: in `menu_show`
+
+-`mangment_screen.java`: in `menu_show`
+
+-`market_screen.java`: in `menu_show`
+</details>
+
+<details>
+  <summary>upgrade system</summary>
+
+mostly used by calling `player` `upgrades` attribute which is an ArrayList.
+
+`player.java` has a method for buying upgrades:
+
+-`buy_upgrade` : used in `upgrades_system.java `in `buy_upgrades` method
+
+the upgrade system logic has its own class in `upgrades_system.java` the methods:
+
+
+-`upgrades_list` : used in `mangment_screen.java` in its own `upgrades_list `method
+
+-`buy_upgrades`: used in `mangment_screen.java` in its own `buy_upgrades`method
+
+-`upgrade_requirement`: used in `buy_upgrades` method inside `upgrades_system.java`
+
+-`have_upgrade` : used to check if the player has an upgrade can be used anywhere as upgrades used anywhere
+
+the `upgrades `ArrayList of strings inside `player.java `is also used inside `damage_system.java` indise the methods:
+
+add_damage,repair_damage,random_damage
+
+`disabled_upgrades` attribute of `player.java` is also used inside `damage_system.java` in these methods:
+
+add_damage,repair_damage,random_damage
+
+`upgrades `and `disabled_upgrades` are also used in `station_info_screen.java` in the methods:
+
+display_station_upgrades,dameged_upgrades,display_player_data
+
+
+</details>
+
