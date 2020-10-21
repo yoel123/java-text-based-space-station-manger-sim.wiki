@@ -103,3 +103,35 @@ display_station_upgrades,dameged_upgrades,display_player_data
 
 </details>
 
+<details>
+  <summary>station personal system</summary>
+
+its data and some of its methods are inside `player.java` and ` station_personal.java` it also uses `character.java` to represent personal types.
+
+the methods in `player.java`:
+
+-`incrament_sallery_owed`
+
+-`pay_sallery`
+
+-`hire_personal`
+
+-`fire_personal`
+
+`s_personal` attribute in `player `class is an instance of `station_personal` class used to store and manipulate personal data
+
+`station_personal.java` methods:
+
+-`create_personal`
+
+-`add_personal`
+
+-`remove_personal`
+
+-`get_personal`
+
+-`personal_list`
+
+-`calculate_salery`
+
+</details>
