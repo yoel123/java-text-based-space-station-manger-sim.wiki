@@ -27,12 +27,20 @@ there are also a few market methods inside player.java  in `game_objects` (for t
 
 also used inside `do_event` in `event_manger` in `game_objects` in smuglers_sell event.
 
--`sell` (item)
+-`sell` (item) is used inside `market_screen.java` in `screens` inside `do_sell`method.
 
--`get_item`
+-`get_item` this get item (player class method to get a player item is used inside (player.java) `buy` twice, inside `sell`,
 
--`items_list`
+and `do_maintenance`.
 
--`can_buy`
+-`items_list`  is used inside `market_screen.java` in `screens` inside `do_sell`method.
 
+-`can_buy` not used
+
+</details>
+
+<details>
+  <summary>tax system</summary>
+
+most of the methods are in `player.java`
 </details>
