@@ -110,7 +110,7 @@ its data and some of its methods are inside `player.java` and ` station_personal
 
 the methods in `player.java`:
 
--`incrament_sallery_owed`
+-`incrament_sallery_owed` used in game_manger.java inside pass_turn method
 
 -`pay_sallery`
 
