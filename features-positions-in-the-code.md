@@ -141,6 +141,7 @@ the methods in `player.java`:
 
 <details>
   <summary>event system system</summary>
+
   most of the code for this system will be inside: `player.java` , `event_manger.java` , `game_manger.java` , `game main.java`.
 
 here we have 3 types of events immediate, regular (that you need to activate), and long term.
