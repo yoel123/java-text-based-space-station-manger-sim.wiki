@@ -140,7 +140,7 @@ the methods in `player.java`:
 </details>
 
 <details>
-  <summary>event system system</summary>
+  <summary>event system </summary>
 
   most of the code for this system will be inside: `player.java` , `event_manger.java` , `game_manger.java` , `game main.java`.
 
@@ -167,5 +167,14 @@ in `player.java` you have:
 `////////////counters////////////`
 
 it's used all around the code mostly: `add_counter`, `add_counter_once`,`remove_counter` to add and remove long term events counters
+
+</details>
+
+<details>
+  <summary>damage system</summary>
+
+it can be used everywhere, events, maintenance etc etc.
+
+
 
 </details>
