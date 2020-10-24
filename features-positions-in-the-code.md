@@ -157,6 +157,14 @@ let's start with `event_manger.java` and its methods:
 
 -`do_long_term_events`: used inside `long_term_events_update` of `event_manger.java`
  
+in `player.java` you have:
 
+-events which is an ArrayList of strings that holds immediate and activatable events data.
+
+-counters the whole counter system is in `player.java` under:
+
+`////////////counters////////////`
+
+it's used all around the code mostly: `add_counter`, `add_counter_once`,`remove_counter` to add and remove long term events counters
 
 </details>
