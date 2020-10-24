@@ -4,6 +4,9 @@ incase you want to explore the code yourself, this is a map of sorts.
 
 no explanation of what it does it just tells you where the code is.
 
+I use it as a brain map (of sorts) when I want to find where something is.
+
+
 click to expand hidden content.
 
 <details>
@@ -138,4 +141,22 @@ the methods in `player.java`:
 
 <details>
   <summary>event system system</summary>
+  most of the code for this system will be inside: `player.java` , `event_manger.java` , `game_manger.java` , `game main.java`.
+
+here we have 3 types of events immediate, regular (that you need to activate), and long term.
+
+let's start with `event_manger.java` and its methods:
+
+-`random_events`: used in `game_manger.java` inside `pass_turn` method
+
+-`do_event`: used inside `game_main.java` under `show_events` method
+
+-`do_immidiate`: used in the method `random_events` inside `event_manger.java`
+
+-`long_term_events_update`: used in `game_manger.java` inside `pass_turn` method
+
+-`do_long_term_events`: used inside `long_term_events_update` of `event_manger.java`
+ 
+
+
 </details>
