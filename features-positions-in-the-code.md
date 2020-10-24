@@ -112,7 +112,7 @@ the methods in `player.java`:
 
 -`incrament_sallery_owed` used in `game_manger`.java inside `pass_turn` method
 
--`pay_sallery`
+-`pay_sallery` used inside `mangment_screen` under the method `personal_do` 
 
 -`hire_personal`
 
