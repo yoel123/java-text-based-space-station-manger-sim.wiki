@@ -114,24 +114,28 @@ the methods in `player.java`:
 
 -`pay_sallery` used inside `mangment_screen` under the method `personal_do` 
 
--`hire_personal`
+-`hire_personal` used inside `mangment_screen` under the method `personal_do`
 
--`fire_personal`
+-`fire_personal` used inside `mangment_screen` under the method `personal_do`
 
 `s_personal` attribute in `player `class is an instance of `station_personal` class used to store and manipulate personal data
 
 `station_personal.java` methods:
 
--`create_personal`
+-`create_personal` used inside the constructor of `station_personal.java`
 
--`add_personal`
+-`add_personal` used inside `player.java` under `hire_personal` method
 
--`remove_personal`
+-`remove_personal` used inside `player.java` under `fire_personal` method
 
--`get_personal`
+-`get_personal` used either in player station_mangment_screen or station_personal
 
--`personal_list`
+-`personal_list` used inside `mangment_screen` under the method `personal_do`
 
--`calculate_salery`
+-`calculate_salery` used in `player.java` under `incrament_sallery_owed` method
 
+</details>
+
+<details>
+  <summary>event system system</summary>
 </details>
