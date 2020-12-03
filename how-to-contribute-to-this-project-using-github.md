@@ -42,7 +42,7 @@ if there are conflicts (like two people edited the same 10 files and same lines,
 
 and test your code to see if it works like it shod before making a pull request.
 
-![test code live dangerously ](https://lh3.googleusercontent.com/proxy/OGpi6LhNGqQLR0tOx9Lsf0yg0_Mm5wwOnycoLKiY2aH2P4jcyONaknUnq7e7MzI-I4i8j1wnds4j4oUvUuyoEoZIDlmmVoZdGELmRtn02mvHxKXgoQJFJLQZn7mhcAsGxQmYyHDJYsjto_h8d9gKLSIXR-qux8EUV9U)
+![test code live dangerously ](https://memegenerator.net/img/instances/400x/55215185.jpg)
 
 and use comments so I don't have to guess what your code does.
 
