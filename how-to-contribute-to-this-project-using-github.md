@@ -46,3 +46,5 @@ and test your code to see if it works like it shod before making a pull request.
 
 and use comments so I don't have to guess what your code does.
 
+![willy wanka tell me again how your code don't need coments](https://user-images.githubusercontent.com/5914687/34965265-a6b6f904-fa07-11e7-92ff-22729040dd0a.png)
+
