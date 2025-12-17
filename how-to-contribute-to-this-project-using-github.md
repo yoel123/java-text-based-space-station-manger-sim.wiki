@@ -27,7 +27,7 @@ or easier just contact me.
 
 **but when your pull is approved:**
 
-![chuck approves pull](https://memegenerator.net/img/instances/64177420.jpg)
+![chuck approves pull](https://cdn.hashnode.com/res/hashnode/image/upload/v1653241922078/K0EM0Gn1_.jpg?auto=compress,format&format=webp)
 
 **and:**
 
